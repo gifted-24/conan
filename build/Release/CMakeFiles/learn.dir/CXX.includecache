@@ -1,0 +1,28 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/workspace/learn/src/learn.cpp
+iostream
+-
+learn.h
+/workspace/learn/src/learn.h
+
+/workspace/learn/src/learn.h
+vector
+-
+string
+-
+
+/workspace/learn/src/main.cpp
+learn.h
+/workspace/learn/src/learn.h
+vector
+-
+string
+-
+

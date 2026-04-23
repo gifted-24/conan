@@ -1,0 +1,1 @@
+/usr/bin/g++  -m64 -O3 -DNDEBUG  -m64 CMakeFiles/learn.dir/src/learn.cpp.o CMakeFiles/learn.dir/src/main.cpp.o  -o learn 
